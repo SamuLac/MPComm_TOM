@@ -1,0 +1,14 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Logs gerados pelos peers e pelo run_local.sh
+logfile*.log
+logs_local/
+*.out
+
+# Resultados de execuções locais (regerados pelo run_local.sh / bench_local.sh)
+resultados_local.csv
+
+# macOS
+.DS_Store
